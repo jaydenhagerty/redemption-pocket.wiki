@@ -1,6 +1,10 @@
 # Welcome to the Redemption TGC Pocket wiki!
 
-The goal of this project is to provide a free and enjoyable way for players to open Redemption packs and collect cards.
+The goal of this project is to provide a free and enjoyable way for players to open [Redemption](https://www.cactusgamedesign.com/redemption/) packs and collect cards.
+
+This is achieved in the form of a mobile web app inspired by [Pokémon TGC Pocket](https://tcgpocket.pokemon.com/)
+
+➡️ Try it for yourself at [redemptionpocket.web.app](https://redemptionpocket.web.app/)
 
 ## 📃 Upcoming Planned Features
 Some cool features that you can expect soon!
